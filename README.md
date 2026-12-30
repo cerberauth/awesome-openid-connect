@@ -239,6 +239,7 @@ Where to discover learning resources about OpenID Connect.
 - [OAuth 2.0 for Browser-Based Applications](https://datatracker.ietf.org/doc/html/rfc10017) - Security and usability best practice for OAuth usage in Browser-based apps.
 - [Selective Disclosure for JWTs (SD-JWT)](https://datatracker.ietf.org/doc/html/rfc9901) - Specification for selective disclosure of JWT elements.
 - [OAuth Identity and Authorization Chaining Across Domains](https://datatracker.ietf.org/doc/html/rfc10092) - Preserves user identity, authorization context, and call-chain history across multiple services and trust domains using OAuth token exchange and JWT-based assertions.
+- [Token Status List (TSL)](https://datatracker.ietf.org/doc/html/rfc10100) - Defines a status mechanism to represent the status, such as revocation or suspension, of tokens secured by JOSE or COSE, including JWT, SD-JWT, CWT and ISO mdoc.
 
 #### Draft
 
